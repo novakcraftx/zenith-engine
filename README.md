@@ -1,2 +1,5 @@
 # zenith-engine
-Lightweight DuckDB utilities and helpers (zenith-engine)
+
+Lightweight `DuckDB` utilities maintained by @novakcraftx.
+
+- Focus: Backend and a bit of infra, mostly keeping things boring.
